@@ -1,109 +1,163 @@
-# Hey, I'm Vanshika Verma! 👋
+ <div align="center">
 
-### Full-Stack Developer | AI/GenAI Enthusiast | Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Vanshika+Verma+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+GenAI+Enthusiast;Turning+ideas+into+working+software." alt="Typing SVG" />
 
-I’m a Computer Science undergraduate passionate about building practical software and AI-powered applications. I enjoy turning ideas into products through clean code, thoughtful design, and continuous learning.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E40AF&height=2&section=header" width="100%" />
 
-- 🎓 B.Tech in Computer Science & Engineering — 2027
-- 💻 Interested in Full-Stack Development, AI/GenAI and Software Engineering
-- 🌱 Currently strengthening DSA, Java and MERN stack development
-- 🚀 Building projects that combine AI, automation and real-world problem solving
+**Computer Science Undergraduate · Full-Stack Development · Artificial Intelligence**
+
+[LinkedIn](https://linkedin.com/in/vanshikaverma1251) · [GitHub](https://github.com/Vanshika1215)
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `$ whoami`
+
+```python
+class Vanshika:
+    def __init__(self):
+        self.role = "Computer Science Undergraduate"
+        self.graduation = 2027
+        self.interests = [
+            "Full-Stack Development",
+            "Artificial Intelligence",
+            "Generative AI",
+            "Problem Solving"
+        ]
+        self.currently_learning = [
+            "Data Structures & Algorithms",
+            "MERN Stack",
+            "RAG & AI Systems"
+        ]
+
+    def ambition(self):
+        return "Build software that solves real problems."
+```
+
+I'm a developer who enjoys exploring the intersection of software engineering and AI. I like building practical applications, experimenting with new technologies, and understanding how things work under the hood.
+
+<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation" />
+
+- 🔭 Building AI-powered applications and automation tools
+- 🧠 Strengthening problem-solving with Java and DSA
+- ⚙️ Exploring backend engineering and AI integrations
+- 🌱 Learning by building, debugging and experimenting
+- 🎯 Working towards becoming a strong software engineer
+
+<br clear="right"/>
+
+---
+
+## `$ tech_stack --list`
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+</p>
 
 **Frontend & Backend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,tailwind" />
+</p>
 
-**AI, Database & Tools**
+**Database, AI & Developer Tools**
 
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,git,github,vscode" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/FAISS-00599C?style=flat-square&logoColor=white" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## `$ ls ./featured-projects`
 
-### 1. VoxPilot — AI Voice & Browser Automation Assistant
+### 01. VoxPilot
+**AI-Powered Voice & Browser Automation Assistant**
+
 A voice-controlled browser automation assistant designed for Hindi and Hinglish interactions.
 
-- Voice-based commands and natural language interaction
+- Natural language voice command understanding
 - Browser automation using Playwright
-- AI-powered command understanding
+- AI-powered command processing
+- Focus on controlled, user-confirmed browser actions
 
-**Tech:** Python, React, Groq, Playwright
+`Python` `React` `Groq` `Playwright`
 
-### 2. JurisNode — Legal Intelligence Platform
-An AI-powered platform that helps users analyze legal documents and understand important clauses.
+### 02. JurisNode
+**AI-Powered Legal Intelligence Platform**
 
-- PDF and image document processing with OCR
-- AI-powered clause extraction and risk classification
-- Interactive dashboard and downloadable reports
+A document intelligence platform that helps users analyze legal documents and identify important clauses.
 
-**Tech:** React, FastAPI, Gemini, Supabase, PyMuPDF, Tesseract
+- PDF and image document upload
+- OCR-based text extraction
+- Gemini-powered structured legal analysis
+- Risk classification and visual dashboard
+- Document history and downloadable reports
 
-### 3. RAGShield — RAG Security Testing Framework
-A framework focused on evaluating security risks in document-based Retrieval-Augmented Generation systems.
+`React` `FastAPI` `Gemini` `Supabase` `PyMuPDF` `PyTesseract`
 
-- Document ingestion and semantic retrieval
-- Prompt injection testing
-- Security evaluation dashboard
+### 03. RAGShield
+**RAG Security Testing Framework**
 
-**Tech:** Python, FastAPI, React, FAISS, Sentence Transformers, Gemini, PostgreSQL
+A framework focused on identifying prompt injection risks in document-based Retrieval-Augmented Generation applications.
 
----
+- Document ingestion and processing
+- Embeddings and semantic retrieval
+- Prompt injection security evaluation
+- Security testing dashboard
 
-## 📚 Currently Learning
-
-- Data Structures & Algorithms in Java
-- MERN Stack Development
-- Generative AI and RAG architectures
-- Backend development and system design fundamentals
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vanshika1215&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vanshika1215&layout=compact&theme=transparent&hide_border=true)
+`Python` `FastAPI` `React` `FAISS` `Sentence Transformers` `Gemini` `PostgreSQL`
 
 ---
 
-## 🐍 Contribution Activity
+## `$ git stats`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vanshika1215/Vanshika1215/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vanshika1215/Vanshika1215/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Vanshika1215/Vanshika1215/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vanshika1215&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
 
-## 🤝 Let's Connect
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vanshika1215&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/vanshikaverma1251)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Vanshika1215)
+<img width="70%" src="https://streak-stats.demolab.com?user=Vanshika1215&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Building, learning, experimenting, and improving — one commit at a time.</i>
-</p>
+## `$ contribution_activity`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Vanshika1215/Vanshika1215/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## `$ connect --with-me`
+
+<div align="center">
+
+<a href="https://linkedin.com/in/vanshikaverma1251">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Vanshika1215">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Open to learning, collaborating and building interesting things.**
+
+<sub>Designed with curiosity. Built with code. Improved with every commit.</sub>
+
+</div>
